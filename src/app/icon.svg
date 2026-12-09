@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#09090b"/>
+  
+  <g fill="#34d399" stroke="#34d399">
+    <!-- Espiral Central -->
+    <path d="M 50 50 m -5 0 a 5 5 0 1 1 10 0 a 10 10 0 1 1 -20 0 a 15 15 0 1 1 30 0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    
+    <!-- Raios Tribais -->
+    <path d="M 50 20 Q 45 30 50 35 Q 55 30 50 20 Z" />
+    <path d="M 50 80 Q 45 70 50 65 Q 55 70 50 80 Z" />
+    <path d="M 20 50 Q 30 45 35 50 Q 30 55 20 50 Z" />
+    <path d="M 80 50 Q 70 45 65 50 Q 70 55 80 50 Z" />
+    
+    <path d="M 28 28 L 35 35 L 32 38 Z" />
+    <path d="M 72 72 L 65 65 L 68 62 Z" />
+    <path d="M 72 28 L 65 35 L 68 38 Z" />
+    <path d="M 28 72 L 35 65 L 32 62 Z" />
+    
+    <!-- Pequenos pontos de energia -->
+    <circle cx="50" cy="15" r="1.5" fill="#34d399" />
+    <circle cx="50" cy="85" r="1.5" fill="#34d399" />
+    <circle cx="15" cy="50" r="1.5" fill="#34d399" />
+    <circle cx="85" cy="50" r="1.5" fill="#34d399" />
+  </g>
+</svg>

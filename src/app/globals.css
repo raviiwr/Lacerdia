@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Paleta Obsidian Emerald */
+  --color-emerald-300: #6ee7b7;
+  --color-emerald-400: #34d399; /* O Neon principal */
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-800: #064e3b;
+  
+  --color-bg: #030705; /* Preto quase absoluto com fundo verde */
+  --color-bg-soft: #06120c; /* Verde escuro para painéis */
+  --color-border: #0f281b; /* Borda verde sutil */
+  
+  --color-text: #ecfdf5; /* Branco suave */
+  --color-text-muted: #6ee7b7; /* Texto secundário verde-água */
+
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --radius-lg: 0.875rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--color-emerald-800); }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  html, body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    font-family: var(--font-sans);
+    background-image: radial-gradient(circle at 50% 0%, rgba(6, 78, 59, 0.15) 0%, transparent 70%);
+    background-attachment: fixed;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Botão Primário Premium */
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-emerald-600) 0%, var(--color-emerald-800) 100%);
+  border: 1px solid var(--color-emerald-500);
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-lg);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.15);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+.btn-primary:hover { 
+  background: linear-gradient(135deg, var(--color-emerald-500) 0%, var(--color-emerald-600) 100%);
+  box-shadow: 0 0 20px rgba(52, 211, 153, 0.3);
+  transform: translateY(-1px);
+}
+.btn-primary:active { transform: translateY(1px); }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; transform: none; }
+
+/* Logo */
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.brand-ia {
+  color: var(--color-emerald-400);
+  text-shadow: 0 0 15px rgba(52, 211, 153, 0.4);
+}
+
+/* Efeito Glassmorphism para Painéis */
+.glass-panel {
+  background: rgba(6, 18, 12, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
 }
