@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+ 🧠 LacerdIA
 
-## Getting Started
+Uma plataforma de inteligência artificial conversacional completa, multimodal e segura. A LacerdIA permite que usuários conversem com a IA, enviem imagens, usem entrada de voz e mantenham um histórico de conversas salvo na nuvem.
 
-First, run the development server:
+✨ Funcionalidades
 
+- 💬 **Chat em Tempo Real**: Respostas instantâneas usando a Groq API (modelos ultra-rápidos).
+- 🖼️ **Multimodalidade**: Envie ou cole (`Ctrl+V`) imagens para que a IA possa analisá-las.
+- 🎙️ **Entrada de Voz**: Fale com a IA usando a Web Speech API nativa do navegador.
+- 🔐 **Autenticação**: Sistema de login e criação de conta com NextAuth.js.
+- 📝 **Histórico de Conversas**: Salve, renomeie e exclua conversas (salvas no PostgreSQL via Prisma).
+- 👤 **Modo Visitante**: Chat público protegido com Rate Limiting para evitar spam (Upstash Redis).
+- 📋 **Exportação e Cópia**: Copie respostas com um clique ou exporte a conversa inteira em Markdown.
+- 🎨 **UI/UX Avançada**: Tema escuro, responsivo, com Auto-scroll e renderização de Markdown/Blocos de código.
+
+ Tecnologias Utilizadas
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **Estilização**: [Tailwind CSS](https://tailwindcss.com/)
+- **Inteligência Artificial**: [Vercel AI SDK](https://sdk.vercel.ai/docs) + [Groq API](https://groq.com/)
+- **Banco de Dados**: [PostgreSQL (Neon)](https://neon.tech/) + [Prisma ORM](https://www.prisma.io/)
+- **Autenticação**: [NextAuth.js](https://next-auth.js.org/)
+- **Rate Limiting**: [Upstash Redis](https://upstash.com/)
+
+🛠️ Como rodar o projeto localmente
+
+### Pré-requisitos
+Você vai precisar de:
+- Node.js (versão 18+)
+- Uma chave de API da [Groq](https://console.groq.com/)
+- Um banco PostgreSQL (local ou [Neon](https://neon.tech/))
+- Um banco Redis (local ou [Upstash](https://upstash.com/))
+
+Passo a passo
+
+1. Clone o repositório:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/raviiwr/Lacerdia.git
+cd Lacerdia
